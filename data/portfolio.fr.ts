@@ -132,6 +132,24 @@ export const articles: Article[] = [
 
 export const milestones: Milestone[] = [
   {
+    date: "DÉC. 2026 → AUJOURD’HUI",
+    title: "DevOps — startup tech, Dakar",
+    description: "CI/CD, conteneurs et infrastructure cloud au service d’une équipe produit, en environnement startup.",
+    category: "Expériences",
+  },
+  {
+    date: "SEPT. → NOV. 2026",
+    title: "Deputy Venue IT Manager — JOJ Dakar 2026",
+    description: "Opérations IT de la Dakar Arena : readiness, déploiement des équipements, incidents gérés sous ServiceNow et support de plus de 100 utilisateurs avec les équipes SONATEL.",
+    category: "Expériences",
+  },
+  {
+    date: "OCT. 2026",
+    title: "Dakar 2026 ITSM Certified — Niveau 3",
+    description: "Processus de gestion des services IT et ServiceNow validés à 90 % sur 6 modules.",
+    category: "Certifications",
+  },
+  {
     date: "JUIL. 2026",
     title: "AWS Certified Cloud Practitioner — CLF-C02",
     description: "Fondamentaux AWS validés ; certification active jusqu’en juillet 2029.",
@@ -139,35 +157,41 @@ export const milestones: Milestone[] = [
   },
   {
     date: "FÉV. → JUIL. 2026",
-    title: "Orange Digital Center Sénégal — Cloud & DevOps",
+    title: "Orange Digital Center Sénégal — AWS re/Start, Cloud & DevOps",
     description: "Parcours intensif : cloud AWS, automatisation, conteneurs, CI/CD et exploitation.",
     category: "Formations",
   },
   {
-    date: "JUIL. 2024 → JUIL. 2025",
-    title: "Full Stack Developer & Technical Lead — Écoles Au Sénégal",
-    description: "Développement produit, décisions d’architecture et accompagnement technique de l’équipe.",
-    category: "Projets",
-  },
-  {
-    date: "2024",
+    date: "JUIL. → OCT. 2025",
     title: "EDACY / Talent 4 Startups — Architecture logicielle",
     description: "Conception de systèmes maintenables, découpage applicatif et arbitrages techniques.",
     category: "Formations",
   },
   {
-    date: "2023",
-    title: "SOSEN Afrique",
+    date: "JUIL. 2024 → JUIN 2025",
+    title: "Full Stack Developer & Technical Lead — Écoles Au Sénégal",
+    description: "Développement produit, décisions d’architecture et accompagnement technique de l’équipe.",
+    category: "Expériences",
+  },
+  {
+    date: "2021 → 2024",
+    title: "ESP Dakar — DSTI puis Licence pro Génie Logiciel & SI",
+    description: "Socle en développement, systèmes d’information et ingénierie logicielle ; licence obtenue avec mention.",
+    category: "Formations",
+  },
+  {
+    date: "MAI → SEPT. 2023",
+    title: "Développeur Web & Mobile — SOSEN Afrique",
     description: "Contribution à des produits numériques utiles, au croisement du développement et du terrain.",
-    category: "Projets",
+    category: "Expériences",
   },
 ];
 
 export const skills = [
-  { domain: "Cloud & Infra", index: "01", items: ["AWS", "Terraform", "Docker", "Kubernetes"] },
-  { domain: "CI/CD", index: "02", items: ["Jenkins", "GitHub Actions", "GitLab CI"] },
+  { domain: "Cloud & Infra", index: "01", items: ["AWS", "Terraform", "Docker", "Kubernetes", "Linux"] },
+  { domain: "CI/CD", index: "02", items: ["Jenkins", "GitHub Actions", "GitLab CI", "ArgoCD"] },
   { domain: "Développement", index: "03", items: ["React", "Laravel", "TypeScript", "PostgreSQL"] },
-  { domain: "Observabilité", index: "04", items: ["Prometheus", "Grafana", "SonarQube", "CloudWatch"] },
+  { domain: "Observabilité & Ops", index: "04", items: ["Prometheus", "Grafana", "SonarQube", "CloudWatch", "ServiceNow"] },
 ] as const;
 
 export const navItems = [

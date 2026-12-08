@@ -22,7 +22,7 @@ export default function Home() {
           <div className="hero-orbit hero-orbit--two" aria-hidden="true" />
           <div className="hero-content">
             <Reveal>
-              <div className="availability"><i /><span>Disponible pour de nouvelles missions</span><em>Dakar · GMT</em></div>
+              <div className="availability"><i /><span>En poste · ouvert aux opportunités CDI &amp; freelance</span><em>Dakar · GMT</em></div>
               <p className="hero-kicker"><span>~/virtual-voyager</span><b>→</b> infrastructure fiable, impact réel</p>
               <h1 id="hero-title">Seydina Limamou<br /><span>Laye Yade.</span></h1>
               <div className="hero-role"><strong>Cloud &amp; DevOps Engineer</strong><p>Je transforme des idées en systèmes qui voyagent sereinement de la première ligne de code jusqu’à la production.</p></div>
@@ -52,10 +52,11 @@ export default function Home() {
               <p>C’est là que le voyage a changé d’altitude. Du code applicatif aux pipelines, des serveurs configurés à la main à l’infrastructure décrite, testée et reproductible.</p>
             </Reveal>
             <Reveal delay={.1} className="story-route">
-              <div className="route-line" aria-hidden="true"><i /><i /><i /></div>
+              <div className="route-line" aria-hidden="true"><i /><i /><i /><i /></div>
               <article><time>ORIGINE</time><h3>Développeur full stack</h3><p>PHP, Laravel et la culture du produit m’ont appris à partir du besoin, pas de l’outil.</p></article>
-              <article><time>2024</time><h3>Architecture logicielle</h3><p>EDACY / Talent 4 Startups : apprendre à faire des choix qui restent lisibles quand le système grandit.</p></article>
+              <article><time>2025</time><h3>Architecture logicielle</h3><p>EDACY / Talent 4 Startups : apprendre à faire des choix qui restent lisibles quand le système grandit.</p></article>
               <article><time>FÉV. → JUIL. 2026</time><h3>Cloud &amp; DevOps</h3><p>Orange Digital Center Sénégal : AWS, IaC, conteneurs et livraison continue comme nouvelle carte du territoire.</p></article>
+              <article><time>SEPT. 2026 → AUJOURD’HUI</time><h3>Terrain &amp; production</h3><p>Des opérations IT des JOJ Dakar 2026 au DevOps en startup : l’infrastructure confrontée aux vrais utilisateurs et aux vrais incidents.</p></article>
             </Reveal>
           </div>
           <Reveal className="manifesto"><span>01.1</span><blockquote>« Le cloud n’est pas une destination. C’est la capacité à livrer, observer et améliorer sans perdre le cap. »</blockquote></Reveal>
@@ -99,7 +100,7 @@ export default function Home() {
         </Chapter>
         <Chapter id="contact" number="06" label="Contact" tone="base">
           <div className="contact-grid">
-            <Reveal><header className="section-heading"><p className="eyebrow">Prochaine destination</p><h2 id="contact-title">Un système à fiabiliser ?<br /><em>Parlons-en.</em></h2><p className="contact-intro">Mission cloud, pipeline à industrialiser ou produit open source à faire grandir : racontez-moi le prochain chapitre.</p></header></Reveal>
+            <Reveal><header className="section-heading"><p className="eyebrow">Prochaine destination</p><h2 id="contact-title">Un système à fiabiliser ?<br /><em>Parlons-en.</em></h2><p className="contact-intro">Poste en CDI, mission freelance, pipeline à industrialiser ou produit open source à faire grandir : racontez-moi le prochain chapitre.</p></header></Reveal>
             <Reveal delay={.12} className="contact-panel">
               <div className="contact-status"><i /><span>Canal ouvert</span><time>Réponse sous 48 h</time></div>
               <a className="contact-email" href={`mailto:${identity.email}?subject=Prochain%20voyage%20cloud%20%2F%20DevOps`}><small>Email</small><strong>{identity.email}</strong><span aria-hidden="true">↗</span></a>
