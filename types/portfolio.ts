@@ -18,6 +18,7 @@ export type Project = {
 };
 
 export type MilestoneCategory =
+  | "Expériences"
   | "Certifications"
   | "Projets"
   | "Compétitions"

@@ -4,7 +4,7 @@ import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { useState } from "react";
 import { milestones } from "@/data/portfolio.fr";
 
-const filters = ["Tout", "Certifications", "Projets", "Formations"] as const;
+const filters = ["Tout", "Expériences", "Certifications", "Formations"] as const;
 
 export function JourneyTimeline() {
   const [active, setActive] = useState<(typeof filters)[number]>("Tout");
