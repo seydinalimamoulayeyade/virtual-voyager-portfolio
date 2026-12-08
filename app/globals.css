@@ -95,7 +95,7 @@ kbd { padding: .15rem .35rem; border: 1px solid var(--line); border-radius: 3px;
 .story-route { position: relative; display: grid; gap: 2.2rem; padding-left: 2.2rem; }
 .route-line { position: absolute; left: 0; top: .5rem; bottom: .5rem; width: 1px; background: var(--line); }
 .route-line i { position: absolute; left: -4px; width: 9px; height: 9px; background: var(--surface-raised); border: 2px solid var(--accent); border-radius: 50%; }
-.route-line i:nth-child(1){top:0}.route-line i:nth-child(2){top:47%}.route-line i:nth-child(3){bottom:0}
+.route-line i:nth-child(1){top:0}.route-line i:nth-child(2){top:32%}.route-line i:nth-child(3){top:64%}.route-line i:nth-child(4){bottom:0}
 .story-route article { padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
 .story-route time { color: var(--accent); font: .65rem var(--font-jetbrains); }
 .story-route h3 { margin: .35rem 0; font-size: 1.2rem; }
