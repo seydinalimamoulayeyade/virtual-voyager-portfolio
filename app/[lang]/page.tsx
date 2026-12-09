@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { Hero } from "./_components/hero";
 import { SiteFooter } from "./_components/site-footer";
 import { SiteHeader } from "./_components/site-header";
 import { getDictionary, hasLocale } from "./dictionaries";
@@ -14,10 +15,8 @@ export default async function Home({ params }: Props) {
   return (
     <>
       <SiteHeader lang={lang} t={t.header} />
-      <main className="grid-bg grid min-h-[70vh] place-items-center bg-inset px-8">
-        <p className="font-mono text-sm text-fg-muted">
-          <span className="text-accent">seydina@github</span>:~$ {t.wip}
-        </p>
+      <main>
+        <Hero t={t.hero} pipeline={t.pipeline} />
       </main>
       <SiteFooter t={t.footer} />
     </>
