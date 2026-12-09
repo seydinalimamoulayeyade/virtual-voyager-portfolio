@@ -169,7 +169,7 @@ export const milestones: Milestone[] = [
   },
   {
     date: "JUIL. 2024 → JUIN 2025",
-    title: "Full Stack Developer & Technical Lead — Écoles Au Sénégal",
+    title: "Développeur Full Stack — Écoles Au Sénégal",
     description: "Développement produit, décisions d’architecture et accompagnement technique de l’équipe.",
     category: "Expériences",
   },
