@@ -55,6 +55,7 @@ export const fr: CaseStudy = {
   incident: {
     error: "UnsupportedDocumentException",
     title: "Le bug qui m'a plus appris que le schéma d'architecture",
+    lang: "fr",
     text: "Le retour d'expérience complet sur cet échec de Textract, publié sur Medium.",
     cta: "Lire l'article ↗",
     href: ARTICLE,
@@ -108,6 +109,7 @@ export const en: CaseStudy = {
   incident: {
     error: "UnsupportedDocumentException",
     title: "Le bug qui m'a plus appris que le schéma d'architecture",
+    lang: "fr",
     text: "A full write-up of this Textract failure, published on Medium (in French).",
     cta: "Read the article ↗",
     href: ARTICLE,

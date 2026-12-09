@@ -18,5 +18,6 @@ export type CaseStudy = {
   };
   decisions: { title: string; items: { id: string; title: string; text: string }[] };
   delivered: { title: string; items: string[]; next: string };
-  incident: { error: string; title: string; text: string; cta: string; href: string };
+  // `lang` : langue de l'article, annoncée aux lecteurs d'écran quand elle diffère de la page.
+  incident: { error: string; title: string; lang: "fr" | "en"; text: string; cta: string; href: string };
 };
