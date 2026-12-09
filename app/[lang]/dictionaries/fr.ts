@@ -117,6 +117,17 @@ export const fr = {
       { label: "Medium", href: "https://medium.com/@seydinalimamoulayeyade" },
     ],
   },
+  caseStudy: {
+    titleSuffix: "étude de cas · Seydina Limamou Laye Yade",
+    breadcrumb: "~/études-de-cas",
+    role: "RÔLE",
+    period: "PÉRIODE",
+    stack: "STACK",
+    links: "LIENS",
+    navLabel: "Études de cas",
+    back: "← Toutes les études de cas",
+    sections: { problem: "01 · LE PROBLÈME" },
+  },
   footer: { copyright: "© 2026 Seydina Limamou Laye Yade · Dakar, Sénégal" },
   hero: {
     status: "EN POSTE · OUVERT CDI & FREELANCE",

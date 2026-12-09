@@ -103,6 +103,17 @@ export const en: Dictionary = {
       { label: "Medium", href: "https://medium.com/@seydinalimamoulayeyade" },
     ],
   },
+  caseStudy: {
+    titleSuffix: "case study · Seydina Limamou Laye Yade",
+    breadcrumb: "~/case-studies",
+    role: "ROLE",
+    period: "PERIOD",
+    stack: "STACK",
+    links: "LINKS",
+    navLabel: "Case studies",
+    back: "← All case studies",
+    sections: { problem: "01 · THE PROBLEM" },
+  },
   footer: { copyright: "© 2026 Seydina Limamou Laye Yade · Dakar, Senegal" },
   hero: {
     status: "EMPLOYED · OPEN TO FULL-TIME & FREELANCE",
