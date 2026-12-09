@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* Thème « Control plane » : console sombre, alignée sur le profil GitHub. */
+@theme {
+  --color-canvas: #0d1117;
+  --color-inset: #010409;
+  --color-surface: #161b22;
+  --color-line: #30363d;
+  --color-line-muted: #21262d;
+
+  --color-fg: #e6edf3;
+  --color-fg-soft: #c9d1d9;
+  --color-fg-muted: #9198a1;
+
+  --color-accent: #1d9e75;
+  --color-accent-bright: #7ee2b8;
+  --color-accent-ink: #04140d;
+  --color-success: #3fb950;
+  --color-attention: #d29922;
+
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent-bright);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-accent-ink);
+  }
+}
+
+/* Quadrillage de fond des en-têtes. */
+@utility grid-bg {
+  background-image:
+    linear-gradient(#ffffff0a 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff0a 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+  }
+}
