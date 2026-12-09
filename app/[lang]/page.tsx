@@ -12,7 +12,6 @@ import { getDictionary, hasLocale } from "./dictionaries";
 
 type Props = { params: Promise<{ lang: string }> };
 
-// Les sections arrivent une par une (sous-issues de #19).
 export default async function Home({ params }: Props) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
