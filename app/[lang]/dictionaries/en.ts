@@ -20,5 +20,28 @@ export const en: Dictionary = {
     ],
   },
   footer: { copyright: "© 2026 Seydina Limamou Laye Yade · Dakar, Senegal" },
-  wip: "New version under construction.",
+  hero: {
+    status: "EMPLOYED · OPEN TO FULL-TIME & FREELANCE",
+    location: "DAKAR · UTC+0",
+    name: "Seydina Limamou Laye Yade",
+    role: "Cloud & DevOps Engineer.",
+    pitch:
+      "I automate infrastructure, make deployments reliable and make systems observable — from the first commit all the way to production.",
+    ctaPrimary: "See case studies →",
+    ctaSecondary: "Work together",
+  },
+  pipeline: {
+    label: "Career shown as a pipeline",
+    file: "career.yml",
+    trigger: "on: push",
+    statusLabels: { success: "succeeded", running: "running", queued: "queued" },
+    jobs: [
+      { id: "build", label: "BSc Software Eng. · ESP Dakar", when: "2021–24", status: "success" },
+      { id: "train", label: "AWS re/Start", when: "2026", status: "success" },
+      { id: "certify", label: "AWS CCP · ITSM L3", when: "2026", status: "success" },
+      { id: "deploy", label: "Dakar 2026 Youth Olympics", when: "Sep–Nov", status: "success" },
+      { id: "run", label: "DevOps · Cuberfit", when: "ongoing", status: "running" },
+      { id: "next", label: "SAA-C03 → CKA", when: "2027", status: "queued" },
+    ],
+  },
 };
