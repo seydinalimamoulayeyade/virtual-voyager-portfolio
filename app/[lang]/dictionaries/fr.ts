@@ -20,6 +20,41 @@ export const fr = {
       { href: "#contact", label: "contact" },
     ],
   },
+  kpis: {
+    label: "Indicateurs",
+    items: [
+      { value: "1,4k", label: "COMMITS PUBLICS" },
+      { value: "168", label: "PULL REQUESTS" },
+      { value: "100+", label: "UTILISATEURS SUPPORTÉS · JOJ 2026" },
+      { value: "AWS ✓", label: "CLOUD PRACTITIONER · ITSM N3" },
+    ],
+  },
+  services: {
+    eyebrow: "01 · SERVICES",
+    title: "Ce que je peux mettre en production pour vous.",
+    intro: "Missions freelance à distance ou à Dakar, pour startups et PME. Chaque mission se termine par une passation documentée.",
+    available: "AVAILABLE",
+    items: [
+      {
+        slug: "svc/ci-cd",
+        title: "Pipeline CI/CD",
+        text: "Du push au déploiement : tests, contrôle qualité, scan de sécurité et mise en production automatisée.",
+        stack: "GitHub Actions · Jenkins · SonarQube · Trivy",
+      },
+      {
+        slug: "svc/iac-aws",
+        title: "Infrastructure AWS en code",
+        text: "Une infrastructure décrite, versionnée et reproductible : serverless, conteneurs ou Kubernetes.",
+        stack: "Terraform · Lambda · ECS/EKS · IAM",
+      },
+      {
+        slug: "svc/observability",
+        title: "Observabilité & alerting",
+        text: "Métriques, tableaux de bord et alertes utiles : savoir qu'un service tombe avant vos utilisateurs.",
+        stack: "Prometheus · Grafana · Alertmanager · Loki",
+      },
+    ],
+  },
   footer: { copyright: "© 2026 Seydina Limamou Laye Yade · Dakar, Sénégal" },
   hero: {
     status: "EN POSTE · OUVERT CDI & FREELANCE",

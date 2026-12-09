@@ -1,5 +1,7 @@
 import { notFound } from "next/navigation";
 import { Hero } from "./_components/hero";
+import { KpiStrip } from "./_components/kpi-strip";
+import { Services } from "./_components/services";
 import { SiteFooter } from "./_components/site-footer";
 import { SiteHeader } from "./_components/site-header";
 import { getDictionary, hasLocale } from "./dictionaries";
@@ -17,6 +19,8 @@ export default async function Home({ params }: Props) {
       <SiteHeader lang={lang} t={t.header} />
       <main>
         <Hero t={t.hero} pipeline={t.pipeline} />
+        <KpiStrip t={t.kpis} />
+        <Services t={t.services} />
       </main>
       <SiteFooter t={t.footer} />
     </>
