@@ -54,6 +54,21 @@ export const en: Dictionary = {
       },
     ],
   },
+  cases: {
+    eyebrow: "02 · CASE STUDIES",
+    title: "Systems, not screenshots.",
+    newTab: "opens in a new tab",
+    columns: { service: "SERVICE", domain: "DOMAIN", metrics: "KEY FIGURES", status: "STATUS" },
+    statusLabels: { live: "LIVE", code: "CODE" },
+    items: [
+      { name: "JustifAI", pitch: "Fully serverless document processing on AWS", domain: "SERVERLESS · IAC", metrics: "6 Terraform modules · 4 Lambdas + DLQ", status: "code", href: "https://github.com/seydinalimamoulayeyade/justifai" },
+      { name: "devops-portfolio-mern", pitch: "A MERN app industrialised layer by layer", domain: "CI/CD · DEVSECOPS", metrics: "59/59 tests · 0 CRITICAL (Trivy) · 10-stage Jenkins", status: "live", href: "https://devops-portfolio-mern.vercel.app/" },
+      { name: "Microservices e-commerce", pitch: "From Docker Compose to AWS EKS", domain: "KUBERNETES · AWS", metrics: "5 services · 4 databases · EKS via Terraform", status: "code", href: "https://github.com/seydinalimamoulayeyade/microservices-ecommerce" },
+      { name: "API Health Monitor", pitch: "Probes, metrics and actionable alerts", domain: "OBSERVABILITY · SRE", metrics: "30 s probe · Alertmanager → Slack", status: "code", href: "https://github.com/seydinalimamoulayeyade/api-health-monitor" },
+      { name: "ViaOps", pitch: "Learn DevOps like a real pipeline", domain: "OPEN SOURCE", metrics: "9 modules + ArgoCD · ~90 min", status: "live", href: "https://seydinalimamoulayeyade.github.io/viaops/" },
+      { name: "Teranga AI", pitch: "Climate intelligence for the Sahel", domain: "AI · CLIMATE", metrics: "10 countries · 9 languages · 5 ML algorithms", status: "live", href: "https://teranga-assistant.onrender.com/" },
+    ],
+  },
   footer: { copyright: "© 2026 Seydina Limamou Laye Yade · Dakar, Senegal" },
   hero: {
     status: "EMPLOYED · OPEN TO FULL-TIME & FREELANCE",

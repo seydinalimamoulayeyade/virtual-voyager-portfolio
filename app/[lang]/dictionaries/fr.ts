@@ -1,6 +1,16 @@
 type JobStatus = "success" | "running" | "queued";
 const job = (id: string, label: string, when: string, status: JobStatus) => ({ id, label, when, status });
 
+type CaseStatus = "live" | "code";
+const caseItem = (name: string, pitch: string, domain: string, metrics: string, status: CaseStatus, href: string) => ({
+  name,
+  pitch,
+  domain,
+  metrics,
+  status,
+  href,
+});
+
 // Texte de référence : la version anglaise doit avoir exactement les mêmes clés.
 export const fr = {
   meta: {
@@ -53,6 +63,21 @@ export const fr = {
         text: "Métriques, tableaux de bord et alertes utiles : savoir qu'un service tombe avant vos utilisateurs.",
         stack: "Prometheus · Grafana · Alertmanager · Loki",
       },
+    ],
+  },
+  cases: {
+    eyebrow: "02 · ÉTUDES DE CAS",
+    title: "Des systèmes, pas des captures d'écran.",
+    newTab: "s'ouvre dans un nouvel onglet",
+    columns: { service: "SERVICE", domain: "DOMAINE", metrics: "INDICATEURS", status: "STATUT" },
+    statusLabels: { live: "EN LIGNE", code: "CODE" },
+    items: [
+      caseItem("JustifAI", "Traitement de justificatifs 100 % serverless sur AWS", "SERVERLESS · IAC", "6 modules Terraform · 4 Lambdas + DLQ", "code", "https://github.com/seydinalimamoulayeyade/justifai"),
+      caseItem("devops-portfolio-mern", "Une app MERN industrialisée couche par couche", "CI/CD · DEVSECOPS", "59/59 tests · 0 CRITICAL (Trivy) · Jenkins 10 étapes", "live", "https://devops-portfolio-mern.vercel.app/"),
+      caseItem("Microservices e-commerce", "De Docker Compose à AWS EKS", "KUBERNETES · AWS", "5 services · 4 bases · EKS via Terraform", "code", "https://github.com/seydinalimamoulayeyade/microservices-ecommerce"),
+      caseItem("API Health Monitor", "Sondes, métriques et alertes actionnables", "OBSERVABILITÉ · SRE", "Sonde 30 s · Alertmanager → Slack", "code", "https://github.com/seydinalimamoulayeyade/api-health-monitor"),
+      caseItem("ViaOps", "Apprendre le DevOps comme un vrai pipeline", "OPEN SOURCE", "9 modules + ArgoCD · ~90 min", "live", "https://seydinalimamoulayeyade.github.io/viaops/"),
+      caseItem("Teranga AI", "Intelligence climatique pour le Sahel", "IA · CLIMAT", "10 pays · 9 langues · 5 algorithmes ML", "live", "https://teranga-assistant.onrender.com/"),
     ],
   },
   footer: { copyright: "© 2026 Seydina Limamou Laye Yade · Dakar, Sénégal" },
