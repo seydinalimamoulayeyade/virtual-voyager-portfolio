@@ -109,6 +109,28 @@ export default async function CaseStudyPage({ params }: Props) {
               </article>
             ))}
           </div>
+          <Section eyebrow={c.sections.delivered} title={study.delivered.title}>
+            <ul className="mt-6 overflow-hidden rounded-[10px] border border-line">
+              {study.delivered.items.map((item) => (
+                <li key={item} className="flex gap-3 border-b border-line-muted px-5 py-3.5">
+                  <span aria-hidden="true" className="font-bold text-success">✓</span>
+                  {item}
+                </li>
+              ))}
+              <li className="flex gap-3 px-5 py-3.5 text-fg-muted">
+                <span aria-hidden="true">○</span>
+                {study.delivered.next}
+              </li>
+            </ul>
+          </Section>
+          <Section eyebrow={c.sections.incident} title={study.incident.title}>
+            <a href={study.incident.href} target="_blank" rel="noopener noreferrer" className="mt-6 block rounded-[10px] border border-attention/40 bg-attention/5 p-7 hover:border-attention">
+              <p className="font-mono text-[13px] text-attention">✕ {study.incident.error}</p>
+              <p className="mt-3 text-fg-muted">
+                {study.incident.text} <span className="text-accent">{study.incident.cta}</span>
+              </p>
+            </a>
+          </Section>
           <nav aria-label={c.navLabel} className="mt-24 border-t border-line-muted pt-7 pb-24 font-mono text-sm">
             <Link href={`/${lang}#cases`} className="text-fg-muted hover:text-fg">
               {c.back}

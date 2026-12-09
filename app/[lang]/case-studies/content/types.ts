@@ -17,4 +17,6 @@ export type CaseStudy = {
     edges: Record<"created" | "status" | "message" | "ocr" | "review", string>;
   };
   decisions: { title: string; items: { id: string; title: string; text: string }[] };
+  delivered: { title: string; items: string[]; next: string };
+  incident: { error: string; title: string; text: string; cta: string; href: string };
 };
