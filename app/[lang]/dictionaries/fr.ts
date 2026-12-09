@@ -126,7 +126,7 @@ export const fr = {
     links: "LIENS",
     navLabel: "Études de cas",
     back: "← Toutes les études de cas",
-    sections: { problem: "01 · LE PROBLÈME" },
+    sections: { problem: "01 · LE PROBLÈME", architecture: "02 · ARCHITECTURE", decisions: "03 · DÉCISIONS" },
   },
   footer: { copyright: "© 2026 Seydina Limamou Laye Yade · Dakar, Sénégal" },
   hero: {

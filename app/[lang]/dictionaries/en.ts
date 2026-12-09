@@ -112,7 +112,7 @@ export const en: Dictionary = {
     links: "LINKS",
     navLabel: "Case studies",
     back: "← All case studies",
-    sections: { problem: "01 · THE PROBLEM" },
+    sections: { problem: "01 · THE PROBLEM", architecture: "02 · ARCHITECTURE", decisions: "03 · DECISIONS" },
   },
   footer: { copyright: "© 2026 Seydina Limamou Laye Yade · Dakar, Senegal" },
   hero: {

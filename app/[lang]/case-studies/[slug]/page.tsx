@@ -5,6 +5,7 @@ import { SiteFooter } from "../../_components/site-footer";
 import { SiteHeader } from "../../_components/site-header";
 import { getDictionary, hasLocale, locales } from "../../dictionaries";
 import { caseStudies, caseStudySlugs } from "../content";
+import { ArchitectureDiagram } from "./architecture-diagram";
 
 type Props = { params: Promise<{ lang: string; slug: string }> };
 
@@ -94,6 +95,20 @@ export default async function CaseStudyPage({ params }: Props) {
           <Section eyebrow={c.sections.problem} title={study.problem.title}>
             <p className="mt-5 max-w-[760px] text-lg text-fg-muted">{study.problem.text}</p>
           </Section>
+          <Section eyebrow={c.sections.architecture} title={study.architecture.title}>
+            <p className="mt-5 max-w-[760px] text-lg text-fg-muted">{study.architecture.text}</p>
+          </Section>
+          <ArchitectureDiagram t={study.architecture} />
+          <Section eyebrow={c.sections.decisions} title={study.decisions.title} />
+          <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {study.decisions.items.map((adr) => (
+              <article key={adr.id} className="rounded-[10px] border border-line bg-surface p-5.5">
+                <p className="font-mono text-xs text-fg-muted">{adr.id}</p>
+                <h3 className="my-2 text-[19px] font-bold">{adr.title}</h3>
+                <p className="text-[15px] text-fg-muted">{adr.text}</p>
+              </article>
+            ))}
+          </div>
           <nav aria-label={c.navLabel} className="mt-24 border-t border-line-muted pt-7 pb-24 font-mono text-sm">
             <Link href={`/${lang}#cases`} className="text-fg-muted hover:text-fg">
               {c.back}
