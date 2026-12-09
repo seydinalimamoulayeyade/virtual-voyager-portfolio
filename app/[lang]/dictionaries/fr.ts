@@ -105,6 +105,18 @@ export const fr = {
       { date: "05.12.2024", lang: "EN", title: "10 Essential Skills to Become an Expert Laravel Developer", href: "https://seydinalimamoulayeyade.medium.com/10-essential-skills-to-become-an-expert-laravel-developer-d8846f8b7503" },
     ],
   },
+  contact: {
+    prompt: "$ incident open --priority=P1",
+    title: "Un système à fiabiliser ? Parlons-en.",
+    text: "Mission freelance ou poste en CDI : décrivez-moi le contexte, je réponds sous 48 h.",
+    freelance: { label: "Proposer une mission freelance", subject: "Mission freelance" },
+    job: { label: "Discuter d'un poste (CDI)", subject: "Poste en CDI" },
+    links: [
+      { label: "GitHub", href: "https://github.com/seydinalimamoulayeyade" },
+      { label: "LinkedIn", href: "https://linkedin.com/in/limamou-laye" },
+      { label: "Medium", href: "https://medium.com/@seydinalimamoulayeyade" },
+    ],
+  },
   footer: { copyright: "© 2026 Seydina Limamou Laye Yade · Dakar, Sénégal" },
   hero: {
     status: "EN POSTE · OUVERT CDI & FREELANCE",

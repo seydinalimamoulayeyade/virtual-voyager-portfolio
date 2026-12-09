@@ -91,6 +91,18 @@ export const en: Dictionary = {
       { date: "05.12.2024", lang: "EN", title: "10 Essential Skills to Become an Expert Laravel Developer", href: "https://seydinalimamoulayeyade.medium.com/10-essential-skills-to-become-an-expert-laravel-developer-d8846f8b7503" },
     ],
   },
+  contact: {
+    prompt: "$ incident open --priority=P1",
+    title: "Got a system to make reliable? Let's talk.",
+    text: "Freelance mission or full-time role: tell me about the context, I reply within 48 hours.",
+    freelance: { label: "Propose a freelance mission", subject: "Freelance mission" },
+    job: { label: "Discuss a full-time role", subject: "Full-time role" },
+    links: [
+      { label: "GitHub", href: "https://github.com/seydinalimamoulayeyade" },
+      { label: "LinkedIn", href: "https://linkedin.com/in/limamou-laye" },
+      { label: "Medium", href: "https://medium.com/@seydinalimamoulayeyade" },
+    ],
+  },
   footer: { copyright: "© 2026 Seydina Limamou Laye Yade · Dakar, Senegal" },
   hero: {
     status: "EMPLOYED · OPEN TO FULL-TIME & FREELANCE",

@@ -20,7 +20,7 @@ export function FieldNotes({ t }: { t: Dictionary["articles"] }) {
               <span lang={article.lang.toLowerCase()} className="flex-[1_1_400px] text-[19px] font-semibold">
                 {article.title}
               </span>
-              <span aria-hidden="true" className="text-accent">↗</span>
+              <span aria-hidden="true" className="hidden text-accent sm:inline">↗</span>
               <span className="sr-only">({t.newTab})</span>
             </a>
           </li>
