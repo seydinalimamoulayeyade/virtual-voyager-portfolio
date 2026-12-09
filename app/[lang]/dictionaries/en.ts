@@ -69,6 +69,28 @@ export const en: Dictionary = {
       { name: "Teranga AI", pitch: "Climate intelligence for the Sahel", domain: "AI · CLIMATE", metrics: "10 countries · 9 languages · 5 ML algorithms", status: "live", href: "https://teranga-assistant.onrender.com/" },
     ],
   },
+  journey: {
+    eyebrow: "03 · JOURNEY",
+    title: "From application code to production.",
+    steps: [
+      { when: "2021 – 2025", title: "Full Stack Developer", detail: "ESP Dakar, SOSEN, Écoles Au Sénégal", status: "done" },
+      { when: "2025 – 2026", title: "Architecture & Cloud", detail: "Edacy, AWS re/Start, AWS CCP", status: "done" },
+      { when: "SEP – NOV 2026", title: "IT Operations", detail: "Dakar 2026 Youth Olympics · ITSM L3", status: "done" },
+      { when: "DEC 2026 → ● RUNNING", title: "DevOps · Cuberfit", detail: "CI/CD, containers, monitoring", status: "running" },
+      { when: "NEXT · QUEUED", title: "SAA-C03 → CKA", detail: "Heading for SRE", status: "queued" },
+    ],
+  },
+  articles: {
+    eyebrow: "04 · FIELD NOTES",
+    title: "Incidents become articles.",
+    newTab: "opens in a new tab",
+    profile: { label: "All articles on Medium ↗", href: "https://medium.com/@seydinalimamoulayeyade" },
+    items: [
+      { date: "06.07.2026", lang: "FR", title: "Le bug qui m’a plus appris que le schéma d’architecture", href: "https://seydinalimamoulayeyade.medium.com/le-bug-qui-ma-plus-appris-que-le-sch%C3%A9ma-d-architecture-9266bb35f114" },
+      { date: "19.03.2025", lang: "EN", title: "GitHub commit messages", href: "https://seydinalimamoulayeyade.medium.com/github-commit-messages-b92da0d61f33" },
+      { date: "05.12.2024", lang: "EN", title: "10 Essential Skills to Become an Expert Laravel Developer", href: "https://seydinalimamoulayeyade.medium.com/10-essential-skills-to-become-an-expert-laravel-developer-d8846f8b7503" },
+    ],
+  },
   footer: { copyright: "© 2026 Seydina Limamou Laye Yade · Dakar, Senegal" },
   hero: {
     status: "EMPLOYED · OPEN TO FULL-TIME & FREELANCE",

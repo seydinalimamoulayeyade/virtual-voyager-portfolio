@@ -1,6 +1,9 @@
 type JobStatus = "success" | "running" | "queued";
 const job = (id: string, label: string, when: string, status: JobStatus) => ({ id, label, when, status });
 
+type StepStatus = "done" | "running" | "queued";
+const journeyStep = (when: string, title: string, detail: string, status: StepStatus) => ({ when, title, detail, status });
+
 type CaseStatus = "live" | "code";
 const caseItem = (name: string, pitch: string, domain: string, metrics: string, status: CaseStatus, href: string) => ({
   name,
@@ -78,6 +81,28 @@ export const fr = {
       caseItem("API Health Monitor", "Sondes, métriques et alertes actionnables", "OBSERVABILITÉ · SRE", "Sonde 30 s · Alertmanager → Slack", "code", "https://github.com/seydinalimamoulayeyade/api-health-monitor"),
       caseItem("ViaOps", "Apprendre le DevOps comme un vrai pipeline", "OPEN SOURCE", "9 modules + ArgoCD · ~90 min", "live", "https://seydinalimamoulayeyade.github.io/viaops/"),
       caseItem("Teranga AI", "Intelligence climatique pour le Sahel", "IA · CLIMAT", "10 pays · 9 langues · 5 algorithmes ML", "live", "https://teranga-assistant.onrender.com/"),
+    ],
+  },
+  journey: {
+    eyebrow: "03 · PARCOURS",
+    title: "Du code applicatif à la production.",
+    steps: [
+      journeyStep("2021 – 2025", "Développeur Full Stack", "ESP Dakar, SOSEN, Écoles Au Sénégal", "done"),
+      journeyStep("2025 – 2026", "Architecture & Cloud", "Edacy, AWS re/Start, AWS CCP", "done"),
+      journeyStep("SEPT. – NOV. 2026", "Opérations IT", "JOJ Dakar 2026 · ITSM niveau 3", "done"),
+      journeyStep("DÉC. 2026 → ● RUNNING", "DevOps · Cuberfit", "CI/CD, conteneurs, supervision", "running"),
+      journeyStep("NEXT · QUEUED", "SAA-C03 → CKA", "Cap sur le SRE", "queued"),
+    ],
+  },
+  articles: {
+    eyebrow: "04 · NOTES DE TERRAIN",
+    title: "Les incidents deviennent des articles.",
+    newTab: "s'ouvre dans un nouvel onglet",
+    profile: { label: "Tous les articles sur Medium ↗", href: "https://medium.com/@seydinalimamoulayeyade" },
+    items: [
+      { date: "06.07.2026", lang: "FR", title: "Le bug qui m’a plus appris que le schéma d’architecture", href: "https://seydinalimamoulayeyade.medium.com/le-bug-qui-ma-plus-appris-que-le-sch%C3%A9ma-d-architecture-9266bb35f114" },
+      { date: "19.03.2025", lang: "EN", title: "GitHub commit messages", href: "https://seydinalimamoulayeyade.medium.com/github-commit-messages-b92da0d61f33" },
+      { date: "05.12.2024", lang: "EN", title: "10 Essential Skills to Become an Expert Laravel Developer", href: "https://seydinalimamoulayeyade.medium.com/10-essential-skills-to-become-an-expert-laravel-developer-d8846f8b7503" },
     ],
   },
   footer: { copyright: "© 2026 Seydina Limamou Laye Yade · Dakar, Sénégal" },
