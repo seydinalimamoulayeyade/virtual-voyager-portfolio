@@ -133,8 +133,8 @@ export const articles: Article[] = [
 export const milestones: Milestone[] = [
   {
     date: "DÉC. 2026 → AUJOURD’HUI",
-    title: "DevOps — startup tech, Dakar",
-    description: "CI/CD, conteneurs et infrastructure cloud au service d’une équipe produit, en environnement startup.",
+    title: "DevOps (stage) — Cuberfit, Dakar",
+    description: "Seul DevOps d’une équipe produit sur une nouvelle mini-application : CI/CD, conteneurs, déploiement et supervision.",
     category: "Expériences",
   },
   {
@@ -180,9 +180,9 @@ export const milestones: Milestone[] = [
     category: "Formations",
   },
   {
-    date: "MAI → SEPT. 2023",
-    title: "Développeur Web & Mobile — SOSEN Afrique",
-    description: "Contribution à des produits numériques utiles, au croisement du développement et du terrain.",
+    date: "JUIL. → SEPT. 2023",
+    title: "Stagiaire développeur — SOSEN (Solutions Sénégal)",
+    description: "Participation au développement des projets web et mobiles de l’entreprise.",
     category: "Expériences",
   },
 ];
