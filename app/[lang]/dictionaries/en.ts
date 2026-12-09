@@ -19,6 +19,41 @@ export const en: Dictionary = {
       { href: "#contact", label: "contact" },
     ],
   },
+  kpis: {
+    label: "Key figures",
+    items: [
+      { value: "1.4k", label: "PUBLIC COMMITS" },
+      { value: "168", label: "PULL REQUESTS" },
+      { value: "100+", label: "USERS SUPPORTED · DAKAR 2026" },
+      { value: "AWS ✓", label: "CLOUD PRACTITIONER · ITSM L3" },
+    ],
+  },
+  services: {
+    eyebrow: "01 · SERVICES",
+    title: "What I can ship to production for you.",
+    intro: "Freelance missions, remote or in Dakar, for startups and SMEs. Every mission ends with a documented handover.",
+    available: "AVAILABLE",
+    items: [
+      {
+        slug: "svc/ci-cd",
+        title: "CI/CD pipeline",
+        text: "From push to deploy: tests, quality gates, security scanning and automated releases.",
+        stack: "GitHub Actions · Jenkins · SonarQube · Trivy",
+      },
+      {
+        slug: "svc/iac-aws",
+        title: "AWS infrastructure as code",
+        text: "Infrastructure that is described, versioned and reproducible: serverless, containers or Kubernetes.",
+        stack: "Terraform · Lambda · ECS/EKS · IAM",
+      },
+      {
+        slug: "svc/observability",
+        title: "Observability & alerting",
+        text: "Metrics, dashboards and alerts that matter: know a service is down before your users do.",
+        stack: "Prometheus · Grafana · Alertmanager · Loki",
+      },
+    ],
+  },
   footer: { copyright: "© 2026 Seydina Limamou Laye Yade · Dakar, Senegal" },
   hero: {
     status: "EMPLOYED · OPEN TO FULL-TIME & FREELANCE",
