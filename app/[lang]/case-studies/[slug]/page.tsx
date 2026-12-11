@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { SiteFooter } from "../../_components/site-footer";
 import { SiteHeader } from "../../_components/site-header";
 import { getDictionary, hasLocale, locales } from "../../dictionaries";
+import { localizedMetadata } from "../../seo";
 import { caseStudies, caseStudySlugs } from "../content";
 import { ArchitectureDiagram } from "./architecture-diagram";
 
@@ -23,16 +24,22 @@ async function load(params: Props["params"]) {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { study, t } = await load(params);
-  return { title: `${study.name} — ${t.caseStudy.titleSuffix}`, description: study.lede };
+  const { lang, study, t } = await load(params);
+  const { slug } = await params;
+  const title = `${study.name} — ${t.caseStudy.titleSuffix}`;
+  return localizedMetadata({ lang, path: `/case-studies/${slug}`, title, description: study.lede });
 }
 
-function Section({ eyebrow, title, children }: { eyebrow: string; title: string; children?: React.ReactNode }) {
+type SectionProps = { eyebrow: string; title: string; lang?: string; children?: React.ReactNode };
+
+function Section({ eyebrow, title, lang, children }: SectionProps) {
   return (
     <section className="flex flex-wrap gap-x-16 gap-y-6 pt-20">
       <p className="flex-[1_1_220px] font-mono text-[13px] tracking-[.1em] text-accent">{eyebrow}</p>
       <div className="min-w-0 flex-[999_1_560px]">
-        <h2 className="text-[clamp(28px,3vw,36px)] leading-[1.15] font-bold tracking-[-0.03em]">{title}</h2>
+        <h2 lang={lang} className="text-[clamp(28px,3vw,36px)] leading-[1.15] font-bold tracking-[-0.03em]">
+          {title}
+        </h2>
         {children}
       </div>
     </section>
@@ -123,7 +130,7 @@ export default async function CaseStudyPage({ params }: Props) {
               </li>
             </ul>
           </Section>
-          <Section eyebrow={c.sections.incident} title={study.incident.title}>
+          <Section eyebrow={c.sections.incident} title={study.incident.title} lang={study.incident.lang}>
             <a href={study.incident.href} target="_blank" rel="noopener noreferrer" className="mt-6 block rounded-[10px] border border-attention/40 bg-attention/5 p-7 hover:border-attention">
               <p className="font-mono text-[13px] text-attention">✕ {study.incident.error}</p>
               <p className="mt-3 text-fg-muted">

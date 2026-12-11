@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 import { getDictionary, hasLocale, locales } from "./dictionaries";
+import { localizedMetadata, siteUrl } from "./seo";
 import "./control-plane.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -21,8 +22,8 @@ export async function generateMetadata({ params }: Omit<Props, "children">): Pro
   if (!hasLocale(lang)) return {};
   const t = await getDictionary(lang);
   return {
-    title: t.meta.title,
-    description: t.meta.description,
+    metadataBase: new URL(siteUrl),
+    ...localizedMetadata({ lang, path: "", title: t.meta.title, description: t.meta.description }),
     // Non indexé tant que la refonte n'a pas remplacé le site actuel (voir #31).
     robots: { index: false, follow: false },
   };
