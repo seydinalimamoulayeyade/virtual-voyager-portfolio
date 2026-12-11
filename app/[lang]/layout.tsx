@@ -24,8 +24,6 @@ export async function generateMetadata({ params }: Omit<Props, "children">): Pro
   return {
     metadataBase: new URL(siteUrl),
     ...localizedMetadata({ lang, path: "", title: t.meta.title, description: t.meta.description }),
-    // Non indexé tant que la refonte n'a pas remplacé le site actuel (voir #31).
-    robots: { index: false, follow: false },
   };
 }
 
