@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Locale } from "../dictionaries";
 import { locales } from "../dictionaries";
 import type { Dictionary } from "../dictionaries/fr";
+import { LangSwitch } from "./lang-switch";
 
 type Props = { lang: Locale; t: Dictionary["header"] };
 
@@ -22,23 +23,7 @@ export function SiteHeader({ lang, t }: Props) {
           ))}
         </nav>
 
-        <div role="group" aria-label={t.langLabel} className="flex overflow-hidden rounded-md border border-line font-mono text-xs">
-          {locales.map((code) => (
-            <Link
-              key={code}
-              href={`/${code}`}
-              hrefLang={code}
-              aria-current={code === lang ? "true" : undefined}
-              className={
-                code === lang
-                  ? "bg-accent px-3 py-2 font-bold text-accent-ink"
-                  : "px-3 py-2 text-fg-muted transition-colors hover:text-fg"
-              }
-            >
-              {code.toUpperCase()}
-            </Link>
-          ))}
-        </div>
+        <LangSwitch lang={lang} locales={locales} label={t.langLabel} />
 
         <a
           href="/cv-seydina-limamou-laye-yade.pdf"
