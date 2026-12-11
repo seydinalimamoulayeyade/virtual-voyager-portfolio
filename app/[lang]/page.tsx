@@ -25,7 +25,7 @@ export default async function Home({ params }: Props) {
         <Hero t={t.hero} pipeline={t.pipeline} />
         <KpiStrip t={t.kpis} />
         <Services t={t.services} />
-        <CaseCatalog t={t.cases} />
+        <CaseCatalog lang={lang} t={t.cases} />
         <JourneySection t={t.journey} />
         <FieldNotes t={t.articles} />
         <Contact t={t.contact} />
