@@ -16,7 +16,7 @@ export function SiteHeader({ lang, t }: Props) {
 
         <nav aria-label={t.navLabel} className="flex flex-auto flex-wrap gap-x-6 gap-y-1 font-mono text-[13px] tracking-wide">
           {t.links.map((link) => (
-            <a key={link.href} href={link.href} className="text-fg-muted transition-colors hover:text-accent-bright">
+            <a key={link.href} href={`/${lang}${link.href}`} className="text-fg-muted transition-colors hover:text-accent-bright">
               /{link.label}
             </a>
           ))}

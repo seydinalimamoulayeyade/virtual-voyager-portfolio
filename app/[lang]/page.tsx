@@ -1,5 +1,9 @@
 import { notFound } from "next/navigation";
+import { CaseCatalog } from "./_components/case-catalog";
+import { Contact } from "./_components/contact";
+import { FieldNotes } from "./_components/field-notes";
 import { Hero } from "./_components/hero";
+import { JourneySection } from "./_components/journey";
 import { KpiStrip } from "./_components/kpi-strip";
 import { Services } from "./_components/services";
 import { SiteFooter } from "./_components/site-footer";
@@ -21,6 +25,10 @@ export default async function Home({ params }: Props) {
         <Hero t={t.hero} pipeline={t.pipeline} />
         <KpiStrip t={t.kpis} />
         <Services t={t.services} />
+        <CaseCatalog t={t.cases} />
+        <JourneySection t={t.journey} />
+        <FieldNotes t={t.articles} />
+        <Contact t={t.contact} />
       </main>
       <SiteFooter t={t.footer} />
     </>
